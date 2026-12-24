@@ -4,5 +4,6 @@
         "GitHub.copilot-chat",
         "editorconfig.editorconfig",
         "eamodio.gitlens",
+        "yzhang.markdown-all-in-one",
     ]
 }
